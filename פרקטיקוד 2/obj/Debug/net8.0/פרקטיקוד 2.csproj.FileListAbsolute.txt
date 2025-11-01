@@ -1,0 +1,16 @@
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\bin\Debug\net8.0\פרקטיקוד 2.exe
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\bin\Debug\net8.0\seed\HtmlTags.json
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\bin\Debug\net8.0\seed\HtmlVoidTags.json
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\bin\Debug\net8.0\פרקטיקוד 2.deps.json
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\bin\Debug\net8.0\פרקטיקוד 2.runtimeconfig.json
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\bin\Debug\net8.0\פרקטיקוד 2.dll
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\bin\Debug\net8.0\פרקטיקוד 2.pdb
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\obj\Debug\net8.0\פרקטיקוד 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\obj\Debug\net8.0\פרקטיקוד 2.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\obj\Debug\net8.0\פרקטיקוד 2.AssemblyInfo.cs
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\obj\Debug\net8.0\פרקטיקוד 2.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\obj\Debug\net8.0\פרקטיקוד 2.dll
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\obj\Debug\net8.0\refint\פרקטיקוד 2.dll
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\obj\Debug\net8.0\פרקטיקוד 2.pdb
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\obj\Debug\net8.0\פרקטיקוד 2.genruntimeconfig.cache
+C:\Users\user1\Desktop\תכנות ו\פרקטיקוד\פרקטיקוד 2\פרקטיקוד 2\obj\Debug\net8.0\ref\פרקטיקוד 2.dll
